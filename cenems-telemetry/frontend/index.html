@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CenEMS Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Chart.js for visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CenEMS Telemetry Dashboard</h1>
+        </header>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <h2>Buildings</h2>
+                <ul id="building-list">
+                    <!-- Populated by JS -->
+                </ul>
+            </div>
+
+            <div class="dashboard">
+                <h2 id="selected-building-name">Select a Building</h2>
+                
+                <div style="margin-bottom: 10px;">
+                    <label for="metric-select">Metric:</label>
+                    <select id="metric-select" disabled><option>Select a building first</option></select>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="energyChart"></canvas>
+                </div>
+
+                <h3>Latest Readings</h3>
+                <table id="readings-table">
+                    <thead>
+                        <tr>
+                            <th>Device</th>
+                            <th>Metric</th>
+                            <th>Value</th>
+                            <th>Delta</th>
+                            <th>Reset?</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
